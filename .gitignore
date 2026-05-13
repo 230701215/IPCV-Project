@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+VOC2028/
+VOC2028.zip
+SHWD_repo/
+.vscode/
